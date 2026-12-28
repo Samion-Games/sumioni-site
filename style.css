@@ -243,6 +243,21 @@ body {
     margin-bottom: 10px;
 }
 
+/* --- ЧАТ --- */
+
+.chat-box {
+    background: #141414;
+    border: 1px solid #222;
+    border-radius: 8px;
+    padding: 25px;
+    max-width: 760px;
+}
+
+.chat-intro {
+    color: #cccccc;
+    margin-bottom: 20px;
+}
+
 /* --- ПОДДЕРЖАТЬ --- */
 
 .btn-donate {
